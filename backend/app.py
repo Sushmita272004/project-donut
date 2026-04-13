@@ -4,6 +4,7 @@ from core.firebase_config import initialize_firebase
 from features.risk_detection.routes import risk_bp
 from features.deadman_switch.routes import deadman_switch_bp
 from features.deadman_switch.service import start_deadman_switch_monitor
+from features.offline_mesh.routes import offline_mesh_bp
 
 def create_app():
     # Initialize Firebase 
@@ -15,7 +16,7 @@ def create_app():
     # Register API blueprints
     app.register_blueprint(risk_bp, url_prefix='/api/v1/risk-detection')
     app.register_blueprint(deadman_switch_bp, url_prefix='/api/v1/deadman-switch')
-
+    app.register_blueprint(offline_mesh_bp, url_prefix='/api/v1/offline-mesh')
     start_deadman_switch_monitor()
 
     @app.route('/health', methods=['GET'])

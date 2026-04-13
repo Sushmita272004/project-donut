@@ -4,4 +4,13 @@ firebase-admin
 google-cloud-vision
 python-dotenv
 werkzeug
+<<<<<<< Updated upstream
 google-api-python-client
+=======
+
+opencv-python
+
+google-api-python-client
+gunicorn
+
+>>>>>>> Stashed changes
