@@ -26,3 +26,6 @@ credentials.json
 # OS files
 .DS_Store
 Thumbs.db
+
+backend/firebase-credentials.json
+backend/donut-key.json

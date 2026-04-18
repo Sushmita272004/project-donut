@@ -4,7 +4,7 @@ from datetime import datetime
 from typing import Any, Dict, List
 
 from firebase_admin import messaging
-
+from features.offline_mesh.service import activate_mesh
 from core.firebase_config import get_firestore_client
 
 OUTBOX_COLLECTION = "deadman_switch_outbox"
@@ -56,7 +56,15 @@ def build_default_outreach_plan(incident: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def dispatch_outreach(incident: Dict[str, Any]) -> Dict[str, Any]:
-    db = get_firestore_client()
+    try:
+        db = get_firestore_client()
+    except Exception:
+        db = None
+
+    # 🔥 PS3 TRIGGER
+    activate_mesh()
+    print("🔥 Mesh activated from PS2")
+
     plan = build_default_outreach_plan(incident)
     outbox_entries = []
 

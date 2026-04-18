@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743262758969",
+    "project_id": "project-donut-18c23",
+    "storage_bucket": "project-donut-18c23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743262758969:android:4176dcc054087b450145e8",
+        "android_client_info": {
+          "package_name": "com.example.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAi2vW-hICqxjIFZJDW1zBGkkniY3uTz3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
